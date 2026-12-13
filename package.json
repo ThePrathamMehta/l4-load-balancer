@@ -1,0 +1,18 @@
+{
+  "name": "http",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "lb": "node l4-load-balancer.js",
+    "backend1": "node backend-server.js 4001 server-1",
+    "backend2": "node backend-server.js 4002 server-2",
+    "backend3": "node backend-server.js 4003 server-3",
+    "test-lb": "node test-client.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
